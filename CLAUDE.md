@@ -19,6 +19,14 @@ Online brand manuál Apadore (inspirace: Visualbook). Next.js App Router, CSS mo
 - **Logo:** `src/content/logo-paths.ts` (vektor z komponenty Logo ve Figmě, id `2037:5679`).
   Po změně loga ve Figmě znovu načti `vectorPaths` a spusť `npm run brand:assets` (vygeneruje SVG loga a favicony do `public/brand/`).
 
+## Sociální kit ke stažení
+
+- Zdroj: Figma Social media Basic Kit (`4001:79156`), sekce `4001:219995`. Covery a profilovky se exportují **vždy ve 2×** (např. 1128 × 191 → 2256 × 382),
+  jinak je text na retina displejích rozmazaný. Rámce mají ve Figmě nastavený export PNG a JPG `@2x`.
+- Soubory: `public/downloads/socialni-kit/<nazev>-<rozmer>@2x.png|jpg`, balíček `public/downloads/apadore-socialni-kit.zip`
+  (složky `logo`, `profily`, `covery`; bez faviconu, ten je jen v logo kitu).
+- Po každé změně kitu ve Figmě znovu vyexportuj všechny rámce ve 2× a přebal ZIP.
+
 ## Aktualizace z Figmy (postup pro Clauda)
 
 1. Projdi snímky na stránce Brand manuál (`use_figma`, jen čtení) a porovnej texty a hodnoty s `src/content/chapters.ts`.
