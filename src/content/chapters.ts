@@ -480,11 +480,11 @@ export const chapters: Chapter[] = [
         title: { cs: "Sociální kit · základní", en: "Social media kit · basic" },
         body: { cs: "Profilovky a covery pro sítě a platformy. Covery používají základní přechod z homepage. LinkedIn má headline „Design a technologie, které unesou vaše ambice“, Google a Facebook jen headline „Designové a technologické studio z Prahy“ bez loga, protože logo je v profilovce. Loga jsou bílá na čistém navy.", en: "Profile images and covers for social media and platforms. Covers use the base gradient from the homepage. LinkedIn uses the headline “Design and technology that carry your ambitions”; Google and Facebook only the headline “Design and technology studio from Prague” with no logo, as the logo is in the profile image. Logos are white on plain navy." },
         items: [
-          { label: { cs: "Logo pro profily · 800 × 800", en: "Profile logo · 800 × 800" }, src: "/downloads/socialni-kit/apadore-logo-profil-800.jpg", ratio: "1 / 1" },
+          { label: { cs: "Logo pro profily · 800 × 800", en: "Profile logo · 800 × 800" }, src: "/downloads/socialni-kit/apadore-logo-platformy-800@2x.jpg", ratio: "1 / 1" },
           { label: { cs: "LinkedIn osobní banner · 1584 × 396", en: "LinkedIn personal banner · 1584 × 396" }, src: "/downloads/socialni-kit/apadore-linkedin-osobni-banner-1584x396@2x.jpg", ratio: "1584 / 396" },
           { label: { cs: "LinkedIn firemní cover · 1128 × 191", en: "LinkedIn company cover · 1128 × 191" }, src: "/downloads/socialni-kit/apadore-linkedin-firemni-cover-1128x191@2x.jpg", ratio: "1128 / 191" },
-          { label: { cs: "Google Business cover · 1024 × 576", en: "Google Business cover · 1024 × 576" }, src: "/downloads/socialni-kit/apadore-google-cover-1024x576@2x.jpg", ratio: "1024 / 576" },
-          { label: { cs: "Facebook cover · 1640 × 624", en: "Facebook cover · 1640 × 624" }, src: "/downloads/socialni-kit/apadore-facebook-cover-1640x624@2x.jpg", ratio: "1640 / 624" },
+          { label: { cs: "Google Business cover · 1024 × 576", en: "Google Business cover · 1024 × 576" }, src: "/downloads/socialni-kit/apadore-google-cover-1024x576.jpg", ratio: "1024 / 576" },
+          { label: { cs: "Facebook cover · 1640 × 624", en: "Facebook cover · 1640 × 624" }, src: "/downloads/socialni-kit/apadore-facebook-cover-1640x624.jpg", ratio: "1640 / 624" },
         ],
       },
       {
@@ -492,7 +492,7 @@ export const chapters: Chapter[] = [
         title: { cs: "Sociální kit ke stažení", en: "Social media kit download" },
         body: { cs: "Loga, profilovky a covery v jednom balíčku. Rozměry jsou doporučené hodnoty platforem, při nahrání je ověřte v administraci.", en: "Logos, profile images and covers in one package. Sizes are the platforms' recommendations; check them in the admin when uploading." },
         items: [
-          { title: { cs: "Celý sociální kit", en: "The whole social media kit" }, meta: { cs: "ZIP · logo (pozitivní a negativní), profilovky, covery · covery ve 2× pro ostrý text", en: "ZIP · logo (positive and negative), profile images, covers · covers at 2× for sharp text" }, href: "/downloads/apadore-socialni-kit.zip" },
+          { title: { cs: "Celý sociální kit", en: "The whole social media kit" }, meta: { cs: "ZIP · logo (pozitivní a negativní), profilovky, covery · velikosti podle doporučení platforem, kde je potřeba ve 2× pro retina displeje", en: "ZIP · logo (positive and negative), profile images, covers · sizes follow platform recommendations, at 2× where needed for retina displays" }, href: "/downloads/apadore-socialni-kit.zip" },
           { title: { cs: "Sociální kit ve Figmě", en: "Social media kit in Figma" }, meta: { cs: "Figma: Brand manuál › Social media Basic Kit", en: "Figma: Brand manual › Social media Basic Kit" }, href: "https://www.figma.com/design/39VjOmXGf9jAkh1yXBg8SJ/Apadore-2026--NEW-Web---Copy-?node-id=4001-79156" },
           { title: { cs: "Sociální kit na Google Drive", en: "Social media kit on Google Drive" }, meta: { cs: "Zdrojová složka SM Basic Kit", en: "Source folder SM Basic Kit" }, href: "https://drive.google.com/drive/folders/1vRBRoGercGtMn-I5tuz8y0kDxk1Td1a2", cta: { cs: "Google Drive", en: "Google Drive" } },
         ],

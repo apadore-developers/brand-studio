@@ -21,11 +21,13 @@ Online brand manuál Apadore (inspirace: Visualbook). Next.js App Router, CSS mo
 
 ## Sociální kit ke stažení
 
-- Zdroj: Figma Social media Basic Kit (`4001:79156`), sekce `4001:219995`. Covery (s textem) se exportují **vždy ve 2×** (např. 1128 × 191 → 2256 × 382),
-  jinak je text na retina displejích rozmazaný. Profilovky a loga stačí v 1× (zobrazují se malé). Rámce mají ve Figmě nastavený export odpovídajícím měřítkem.
-- Soubory: `public/downloads/socialni-kit/<nazev>-<rozmer>@2x.png|jpg` (covery) a `<nazev>-<rozmer>.png|jpg` (profilovky), balíček `public/downloads/apadore-socialni-kit.zip`
+- Zdroj: Figma Social media Basic Kit (`4001:79156`), sekce `4001:219995`. Rámce mají ve Figmě nastavený export (PNG + JPG) se správným měřítkem.
+- Měřítko podle doporučení platforem; 2× jen tam, kde platforma obrázek roztahuje a text nebo logo by bylo na retina displeji rozmazané:
+  - **2×:** LinkedIn firemní cover 1128 × 191, LinkedIn osobní banner 1584 × 396, DesignRush a StartupJobs cover 1584 × 396, logo pro platformy (Clutch, DesignRush…) 800 × 800.
+  - **1×:** Facebook cover 1640 × 624 (už je to HD doporučení), Google cover 1024 × 576, LinkedIn logo 400, Facebook a Google profilovka 720.
+- Soubory: `public/downloads/socialni-kit/<nazev>-<rozmer>[@2x].png|jpg`, balíček `public/downloads/apadore-socialni-kit.zip`
   (složky `logo`, `profily`, `covery`; bez faviconu, ten je jen v logo kitu).
-- Po každé změně kitu ve Figmě znovu vyexportuj covery ve 2×, profilovky v 1× a přebal ZIP.
+- Po každé změně kitu ve Figmě vše znovu vyexportuj v tomto měřítku a přebal ZIP.
 
 ## Aktualizace z Figmy (postup pro Clauda)
 
