@@ -21,11 +21,11 @@ Online brand manuál Apadore (inspirace: Visualbook). Next.js App Router, CSS mo
 
 ## Sociální kit ke stažení
 
-- Zdroj: Figma Social media Basic Kit (`4001:79156`), sekce `4001:219995`. Covery a profilovky se exportují **vždy ve 2×** (např. 1128 × 191 → 2256 × 382),
-  jinak je text na retina displejích rozmazaný. Rámce mají ve Figmě nastavený export PNG a JPG `@2x`.
-- Soubory: `public/downloads/socialni-kit/<nazev>-<rozmer>@2x.png|jpg`, balíček `public/downloads/apadore-socialni-kit.zip`
+- Zdroj: Figma Social media Basic Kit (`4001:79156`), sekce `4001:219995`. Covery (s textem) se exportují **vždy ve 2×** (např. 1128 × 191 → 2256 × 382),
+  jinak je text na retina displejích rozmazaný. Profilovky a loga stačí v 1× (zobrazují se malé). Rámce mají ve Figmě nastavený export odpovídajícím měřítkem.
+- Soubory: `public/downloads/socialni-kit/<nazev>-<rozmer>@2x.png|jpg` (covery) a `<nazev>-<rozmer>.png|jpg` (profilovky), balíček `public/downloads/apadore-socialni-kit.zip`
   (složky `logo`, `profily`, `covery`; bez faviconu, ten je jen v logo kitu).
-- Po každé změně kitu ve Figmě znovu vyexportuj všechny rámce ve 2× a přebal ZIP.
+- Po každé změně kitu ve Figmě znovu vyexportuj covery ve 2×, profilovky v 1× a přebal ZIP.
 
 ## Aktualizace z Figmy (postup pro Clauda)
 
